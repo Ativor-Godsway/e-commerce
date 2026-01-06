@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from "react";
 import { useGetProductsQuery } from "../redux/productsApi";
-import ProductCard from "../components/ProductCard";
+import ProductCard from "../components/productCard";
 import Footer from "../components/Footer";
 
 const Shop = () => {
